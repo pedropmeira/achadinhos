@@ -23,9 +23,10 @@
    "criado_em": 1793877582.8812034,
    "ativo": false,
    "postado": true,
-   "video": "videos/7.mp4",
+   "video": null,
    "legenda": "Achadinho #7 🔥 Body Splash Masculino Vibration 200ml - Primacial Perfume Bergamota Fresco de R$ 69,90 por R$ 41,61 (40% OFF). Link na bio, procura o nº 7 🔗 #achadinhos #achadinhosmercadolivre #ofertas #promoção",
-   "motivo": "expirou"
+   "motivo": "expirou",
+   "video_expirado": true
   },
   {
    "id": "MLB34075437",
@@ -48,9 +49,10 @@
    "criado_em": 1793877209.9154575,
    "ativo": false,
    "postado": true,
-   "video": "videos/6.mp4",
+   "video": null,
    "legenda": "Achadinho #6 🔥 Ring Light LED Lumi de 33cm com Tripé 2,10m e Luz Ajustável para Maquiagem e Víd de R$ 279,98 por R$ 102,00 (64% OFF). Link na bio, procura o nº 6 🔗 #achadinhos #achadinhosmercadolivre #ofertas #promoção",
-   "motivo": "expirou"
+   "motivo": "expirou",
+   "video_expirado": true
   },
   {
    "id": "MLB24473062",
@@ -73,9 +75,10 @@
    "criado_em": 1793877153.7032928,
    "ativo": false,
    "postado": true,
-   "video": "videos/5.mp4",
+   "video": null,
    "legenda": "Achadinho #5 🔥 Controle GameSir G7 SE com Fio para Xbox One Series S X PC Hall Effect Botões Me de R$ 459,90 por R$ 239,00 (48% OFF). Link na bio, procura o nº 5 🔗 #achadinhos #achadinhosmercadolivre #ofertas #promoção",
-   "motivo": "expirou"
+   "motivo": "expirou",
+   "video_expirado": true
   },
   {
    "id": "MLB33997846",
@@ -98,9 +101,10 @@
    "criado_em": 1793877117.2286263,
    "ativo": false,
    "postado": true,
-   "video": "videos/4.mp4",
+   "video": null,
    "legenda": "Achadinho #4 🔥 Controle Sony CFI-ZCT1W Sem Fio White Ps5 de R$ 699,00 por R$ 409,00 (41% OFF). Link na bio, procura o nº 4 🔗 #achadinhos #achadinhosmercadolivre #ofertas #promoção",
-   "motivo": "preço subiu"
+   "motivo": "preço subiu",
+   "video_expirado": true
   },
   {
    "id": "MLB19140415",
@@ -123,9 +127,10 @@
    "criado_em": 1793877067.763764,
    "ativo": false,
    "postado": true,
-   "video": "videos/3.mp4",
+   "video": null,
    "legenda": "Achadinho #3 🔥 Suplemento Whey Isolate Protein Fuse 1,8kg sabor Morango Dark Lab de R$ 699,90 por R$ 179,90 (74% OFF). Link na bio, procura o nº 3 🔗 #achadinhos #achadinhosmercadolivre #ofertas #promoção",
-   "motivo": "expirou"
+   "motivo": "expirou",
+   "video_expirado": true
   },
   {
    "id": "MLB25371983",
@@ -447,5 +452,5 @@
   "MLB24647466": 1795375943.4550438,
   "MLB80772580": 1795375943.4550438
  },
- "ultima_varredura": 1795595194.1012616
+ "ultima_varredura": 1796377279.1803737
 }
